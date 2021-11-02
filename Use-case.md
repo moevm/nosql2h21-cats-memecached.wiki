@@ -1,6 +1,6 @@
 ## Макет интерфейса
 
-![UI mockup](https://s3.image.hosting/2021/10/30/MtKk.png)
+![UI mockup](https://s3.image.hosting/2021/11/02/uBdL.png)
 
 ## Use cases
 
