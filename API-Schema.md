@@ -45,7 +45,7 @@
 **Result**: Adds the cat and returns a status code
 
 **Endpoint**: /cats/filter <br/>
-**Method**: GET <br/>
+**Method**: POST <br/>
 **Body**: cat query (see below) <br/>
 **Body example**:
 ```
@@ -68,7 +68,7 @@ Could be used only with integer-valued characteristics (see Cat's schema). <br/>
 **Returns**: A list of filtered cats
 
 **Endpoint**: /cats/import <br/>
-**Method**: PUT <br/>
+**Method**: POST <br/>
 **Body**: cats json to import (will erase the existing cat records) <br/>
 **Returns**: Status code
 
