@@ -124,5 +124,5 @@ Could be used only with integer-valued characteristics (see Cat's schema). <br/>
 
 **Endpoint**: /memcached/import <br/>
 **Method**: POST <br/>
-**Body**: key-value json map (see below) <br/>
+**Body**: key-value json map (see above) <br/>
 **Returns**: Status code
