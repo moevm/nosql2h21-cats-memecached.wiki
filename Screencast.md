@@ -1,0 +1,1 @@
+Скринкаст лежит [здесь](https://drive.google.com/file/d/1m6WnPfmjDiTGQCGfBn71btIjYCU0_QEU/view?usp=sharing).
